@@ -1,132 +1,158 @@
-# Zaid Amreliya
+<div align="center">
+<img src="./assets/starboy-identity.svg" alt="Zaid Amreliya — Android and full-stack developer" width="100%">
 
-<picture>
-  <img src="./assets/crystal-identity.svg" alt="Zaid Amreliya — Android and full-stack developer; BCA completed, MCA in progress" width="100%">
-</picture>
+**BCA Graduate · MCA Student · RK University**
 
-**Android & Full-Stack Developer · MCA Student · BCA Graduate**
+I build mobile and web products, backend APIs and data-driven applications.
 
-I build mobile and web applications with an emphasis on practical workflows, secure backend services, thoughtful interfaces and maintainable architecture. My current focus is developing stronger software engineering foundations while pursuing a Master of Computer Applications.
+[Repositories](https://github.com/lucifers-0666?tab=repositories) · [LeetCode](https://leetcode.com/24rSzptybG) · [Contribution history](https://github.com/lucifers-0666)
 
-[Repositories](https://github.com/lucifers-0666?tab=repositories) · [LeetCode](https://leetcode.com/24rSzptybG) · [GitHub activity](https://github.com/lucifers-0666)
+</div>
 
----
+## 01 / About
 
-## 01 / Academic trajectory
+I am pursuing a Master of Computer Applications after completing my Bachelor of Computer Applications. My focus is full-stack and Android development, secure authentication, database design, practical product architecture and independent problem-solving.
 
-```text
-[01]  BCA  >  COMPLETED
-[02]  MCA  >  IN PROGRESS
-      RK University
-```
+## 02 / Technology stack
 
-## 02 / Engineering toolkit
+**8 programming languages · 4 backend technologies · 8 web/mobile technologies · 9 data and infrastructure technologies**
 
-**Languages** — Kotlin · Java · JavaScript · TypeScript · Python · PHP · Dart · C#
+### Programming languages
 
-**Frontend & mobile** — Android · Jetpack Compose · Flutter · React · HTML · CSS · Tailwind CSS · Bootstrap
+<img src="https://skillicons.dev/icons?i=kotlin,java,js,ts,python,php,dart,cs&amp;theme=dark" alt="Kotlin · Java · JavaScript · TypeScript · Python · PHP · Dart · C#" height="35">
 
-**Backend** — Node.js · Express · FastAPI · ASP.NET · PHP
+Kotlin · Java · JavaScript · TypeScript · Python · PHP · Dart · C#
 
-**Data & infrastructure** — PostgreSQL · MySQL · SQL Server · MongoDB · Firebase · Supabase · Git · Docker · GitHub Actions
+### Web & mobile
 
-**Engineering focus** — API design · authentication and authorization · relational modeling · testing · DSA · security fundamentals
+<img src="https://skillicons.dev/icons?i=html,css,react,flutter,androidstudio,tailwind,bootstrap&amp;theme=dark" alt="HTML · CSS · React · Flutter · Android · Jetpack Compose · Tailwind CSS · Bootstrap" height="35"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" height="35">
 
----
+HTML · CSS · React · Flutter · Android · Jetpack Compose · Tailwind CSS · Bootstrap
 
-## 03 / Selected projects
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet&amp;theme=dark" alt="Node.js · Express · FastAPI · ASP.NET" height="35">
+
+Node.js · Express · FastAPI · ASP.NET
+
+### Data & infrastructure
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase,supabase,git,docker,githubactions&amp;theme=dark" alt="PostgreSQL · MySQL · SQL Server · MongoDB · Firebase · Supabase · Git · Docker · GitHub Actions" height="35"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="SQL Server" height="35">
+
+PostgreSQL · MySQL · SQL Server · MongoDB · Firebase · Supabase · Git · Docker · GitHub Actions
+
+## 03 / Project portfolio
+
+Selected work, organized by product rather than contribution count. Technology labels describe the known project stack, not a claim of mastery or production readiness.
 
 ### 01 · AVASTRA / ParkFlow
+Parking reservations, access control, dynamic pricing and management workflows.
 
-Smart parking reservation and management platform with real-time slot availability, smart recommendations, dynamic pricing, QR-based access, EV charging, and role-based panels.
+<img src="https://skillicons.dev/icons?i=php,mysql&amp;theme=dark" alt="PHP · MySQL" height="35">
 
 **Stack:** PHP · MySQL  
-**Focus:** Reservations, access control, pricing, and management workflows.  
-Private repository.
+Private repository
 
-### 02 · Sahy-n
+### 02 · Sahyān
+Route-based carpooling and ride-sharing.
 
-Smart route-based carpooling and ride-sharing platform.
+<img src="https://skillicons.dev/icons?i=flutter,dart,nodejs,express,mongodb&amp;theme=dark" alt="Flutter · Dart · Node.js · Express · MongoDB" height="35">
 
-**Stack:** Flutter · Dart · Node.js · Express.js · MongoDB  
-**Focus:** Route-based matching and ride-sharing workflows.  
-Private repository.
+**Stack:** Flutter · Dart · Node.js · Express · MongoDB  
+Private repository
 
 ### 03 · Industrial Spare Part Portal
+Industrial product and spare-parts management.
 
-Industrial spare-parts portal built with ASP.NET.
+<img src="https://skillicons.dev/icons?i=dotnet&amp;theme=dark" alt="ASP.NET" height="35">
 
 **Stack:** ASP.NET  
-**Focus:** Product and spare-parts portal workflows.  
-[Repository](https://github.com/lucifers-0666/industrial-spare-part-portal)
+[Source repository](https://github.com/lucifers-0666/industrial-spare-part-portal)
 
 ### 04 · Childex
+PHP application under development.
 
-A PHP project currently under active development.
+<img src="https://skillicons.dev/icons?i=php&amp;theme=dark" alt="PHP" height="35">
 
 **Stack:** PHP  
-**Focus:** Application development and server-side workflows.  
-Private repository.
+Private repository
 
 ### 05 · Iffat Logistics
+Inventory and logistics operations.
 
-Full-stack logistics management website for inventory and operational data workflows.
+<img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" alt="Node.js · Express · EJS" height="35"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ejs/ejs-original.svg" alt="EJS" height="35">
 
 **Stack:** Node.js · Express · EJS  
-**Focus:** Logistics, inventory, and data management.  
-Private repository.
+Private repository
 
 ### 06 · ZenoPay
+Payment orchestration, webhook verification and order tracking.
 
-Payment orchestration platform with provider integrations, webhook verification, and order tracking.
+<img src="https://skillicons.dev/icons?i=nodejs,express&amp;theme=dark" alt="Node.js · Express · EJS · Payment APIs" height="35"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/ejs/ejs-original.svg" alt="EJS" height="35">
 
 **Stack:** Node.js · Express · EJS · Payment APIs  
-**Focus:** Payment-provider and order-management workflows.  
-[Repository](https://github.com/lucifers-0666/ZenoPay-V1)
+[Source repository](https://github.com/lucifers-0666/ZenoPay-V1)
 
 ### 07 · WealthOS
+Portfolio analytics, market data and AI-assisted finance insights.
 
-Personal finance dashboard for Indian equities and international ETFs with live prices, portfolio analytics, an AI CFO advisor, and RAG-powered news insights.
+<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript · APIs · RAG" height="35">
 
-**Stack:** JavaScript · APIs · RAG workflows  
-**Focus:** Market data, portfolio analysis, and finance products.  
-[Repository](https://github.com/lucifers-0666/WealthOS)
+**Stack:** JavaScript · APIs · RAG  
+[Source repository](https://github.com/lucifers-0666/WealthOS)
 
-### 08 · JavaScript Learning
+### 08 · KHARCHA
+Expense tracking, budgeting and offline-first synchronization.
 
-A structured learning repository covering JavaScript concepts and code examples.
+<img src="https://skillicons.dev/icons?i=flutter,dart&amp;theme=dark" alt="Flutter · Dart" height="35">
+
+**Stack:** Flutter · Dart  
+Private repository
+
+### 09 · CraftLand
+Artisan marketplace with buyer and seller workflows.
+
+<img src="https://skillicons.dev/icons?i=kotlin,firebase&amp;theme=dark" alt="Kotlin · Jetpack Compose · Firebase" height="35"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" height="35">
+
+**Stack:** Kotlin · Jetpack Compose · Firebase  
+Private repository
+
+### 10 · AR Furniture Viewer
+Android augmented reality furniture placement.
+
+<img src="https://skillicons.dev/icons?i=kotlin&amp;theme=dark" alt="Kotlin · ARCore" height="35">
+
+**Stack:** Kotlin · ARCore  
+Private repository
+
+### 11 · Destinova
+Travel discovery website.
+
+<img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark" alt="HTML · CSS · JavaScript" height="35">
+
+**Stack:** HTML · CSS · JavaScript  
+[Source repository](https://github.com/lucifers-0666/Destinova)
+
+### 12 · JavaScript Learning
+Structured language fundamentals and examples.
+
+<img src="https://skillicons.dev/icons?i=js&amp;theme=dark" alt="JavaScript" height="35">
 
 **Stack:** JavaScript  
-**Focus:** Building stronger JavaScript fundamentals.  
-[Repository](https://github.com/lucifers-0666/javascript-learning)
+[Source repository](https://github.com/lucifers-0666/javascript-learning)
 
-### Additional work
+## 04 / Development activity
 
-- **KHARCHA** — Flutter / Dart expense tracker with category breakdowns, budgeting, and offline-first synchronization. Private repository.
-- **CraftLand** — Kotlin / Jetpack Compose / Firebase artisan marketplace with authentication, inventory, and role-based buyer/seller workflows. Private repository.
-- **AR Furniture Viewer** — Kotlin / ARCore Android experience for placing 3D furniture using plane detection and gestures. Private repository.
-- **Destinova** — Travel discovery site built with HTML, CSS, and JavaScript. [Repository](https://github.com/lucifers-0666/Destinova)
+<div align="center">
+<img src="./github-metrics.svg" alt="GitHub development analytics; snapshot status and contribution calendar" width="100%">
+</div>
 
+[Live GitHub contribution history](https://github.com/lucifers-0666) · [Metrics workflow](https://github.com/lucifers-0666/lucifers-0666/actions/workflows/metrics.yml)
 
+Analytics powered by [lowlighter/metrics](https://github.com/lowlighter/metrics). Generated weekly when configured; automated updates are maintenance activity. Public-data statistics may exclude private work.
 
-## 04 / Development telemetry
+## 05 / Current focus
 
-GitHub's native contribution graph remains the primary record of my activity. The optional analytics snapshot below is generated from GitHub data, not synthetic code commits.
+Secure full-stack systems · Mobile experiences · API architecture · Database integrity · Automated testing · DSA
 
-<!-- metrics:start -->
-[Explore my live contribution history](https://github.com/lucifers-0666)
-<!-- metrics:end -->
-
-The analytics integration uses [lowlighter/metrics](https://github.com/lowlighter/metrics). See [setup and privacy notes](./METRICS.md). Automated refreshes are maintenance activity, not evidence of application development.
-
----
-
-## 05 / Current direction
-
-- Build reliable full-stack and mobile products with clear architecture.
-- Improve backend security, database integrity, automated tests and deployment workflows.
-- Develop stronger independent problem-solving and algorithmic skills.
-
-**Engineering principle:** Make it work. Make it right. Make it fast.
-
-[Explore repositories](https://github.com/lucifers-0666?tab=repositories) · [Practice on LeetCode](https://leetcode.com/24rSzptybG)
+**Make it work. Make it right. Make it fast.**
