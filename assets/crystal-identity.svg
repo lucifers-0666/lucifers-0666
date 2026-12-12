@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+<title id="title">Zaid Amreliya — crystal identity</title><desc id="desc">Silver and ice-blue typography on an obsidian field, with angular crystalline facets and ASCII symbols.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101820"/><stop offset="1" stop-color="#080b10"/></linearGradient><linearGradient id="ice" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7fcff"/><stop offset=".45" stop-color="#c7e4f2"/><stop offset=".5" stop-color="#7998ad"/><stop offset="1" stop-color="#e1eef5"/></linearGradient><linearGradient id="facet" x2="1" y2="1"><stop stop-color="#e3f7ff" stop-opacity=".65"/><stop offset="1" stop-color="#40738c" stop-opacity=".06"/></linearGradient></defs>
+<path fill="url(#bg)" d="M0 0H1000V280H0Z"/>
+<g fill="url(#facet)" stroke="#b2d9ed" stroke-opacity=".35" stroke-width="1"><path d="M790 0 1000 0 930 142 842 82Z"/><path d="M842 82 930 142 806 280 740 180Z"/><path d="M930 142 1000 0 1000 280 806 280Z"/><path d="M790 0 842 82 740 180 680 0Z"/></g>
+<path d="M40 35H640M40 244H960" stroke="#8199a9" stroke-opacity=".55"/>
+<g font-family="monospace" fill="#a8bfce" font-size="14" letter-spacing="2"><text x="44" y="59">IDENTITY / 0x0666</text><text x="44" y="230">BCA [COMPLETE]  //  MCA [IN PROGRESS]</text><text x="44" y="266">MOBILE + WEB  /  SOFTWARE ENGINEERING</text><text x="785" y="210" font-size="12">0101 :: 1010</text><text x="803" y="228" font-size="12">0011 :: 0110</text></g>
+<text x="40" y="135" font-family="Arial, sans-serif" font-size="65" font-weight="700" letter-spacing="-2" fill="url(#ice)">ZAID AMRELIYA</text>
+<text x="44" y="174" font-family="Arial, sans-serif" font-size="23" fill="#e5eff5" letter-spacing="1">ANDROID &amp; FULL-STACK DEVELOPER</text>
+<path d="M44 192H586L610 180" fill="none" stroke="#b3d9ed" stroke-width="1.5"/>
+</svg>

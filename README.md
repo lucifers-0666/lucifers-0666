@@ -1,62 +1,40 @@
-<div align="center">
-
 # Zaid Amreliya
 
-### Android & Full-Stack Developer
+<picture>
+  <img src="./assets/crystal-identity.svg" alt="Zaid Amreliya — Android and full-stack developer; BCA completed, MCA in progress" width="100%">
+</picture>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Building+practical+software+across+mobile+and+web;Designing+APIs%2C+data+flows%2C+and+product+experiences;Learning+continuously.+Shipping+with+intent." alt="Animated introduction: building practical software across mobile and web" />
+**Android & Full-Stack Developer · MCA Student · BCA Graduate**
 
-[![GitHub](https://img.shields.io/badge/GitHub-lucifers--0666-161B22?style=flat-square&logo=github)](https://github.com/lucifers-0666)
-[![Projects](https://img.shields.io/badge/Projects-view-161B22?style=flat-square&logo=github)](https://github.com/lucifers-0666?tab=repositories)
-[![LeetCode](https://img.shields.io/badge/LeetCode-24rSzptybG-161B22?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/24rSzptybG)
+I build mobile and web applications with an emphasis on practical workflows, secure backend services, thoughtful interfaces and maintainable architecture. My current focus is developing stronger software engineering foundations while pursuing a Master of Computer Applications.
 
-</div>
-
----
-
-## About
-
-I am a BCA student and Android / full-stack developer who enjoys turning ideas into working software. My work includes mobile applications, full-stack platforms, backend APIs, authentication, dashboards, payment workflows, databases, and data-driven product features.
-
-I am currently strengthening my software engineering foundations through project work, backend architecture, testing, documentation, and data structures and algorithms.
-
-## What I build
-
-<table>
-<tr>
-<td width="25%" align="center">📱<br><b>Mobile</b><br><sub>Android · Flutter</sub></td>
-<td width="25%" align="center">🌐<br><b>Full-stack</b><br><sub>Web · APIs · Dashboards</sub></td>
-<td width="25%" align="center">⚙️<br><b>Backend</b><br><sub>Auth · Data · Workflows</sub></td>
-<td width="25%" align="center">🧠<br><b>Problem solving</b><br><sub>DSA · Algorithms</sub></td>
-</tr>
-</table>
-
-## Technology stack
-
-<div align="center">
-
-### Languages
-<img src="https://skillicons.dev/icons?i=kotlin,java,js,ts,python,php,dart&theme=dark" alt="Kotlin, Java, JavaScript, TypeScript, Python, PHP, and Dart" />
-
-### Mobile and UI
-<img src="https://skillicons.dev/icons?i=androidstudio,flutter,html,css,react,tailwind&theme=dark" alt="Android Studio, Flutter, HTML, CSS, React, and Tailwind CSS" />
-
-### Backend, data, and tools
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,dotnet,postgres,mysql,mongodb,firebase,supabase,git,github,vscode,vercel&theme=dark" alt="Node.js, Express, FastAPI, .NET, PostgreSQL, MySQL, MongoDB, Firebase, Supabase, Git, GitHub, VS Code, and Vercel" />
-
-</div>
-
-> Icons are visual shortcuts; the project descriptions below show where the technologies are used.
+[Repositories](https://github.com/lucifers-0666?tab=repositories) · [LeetCode](https://leetcode.com/24rSzptybG) · [GitHub activity](https://github.com/lucifers-0666)
 
 ---
 
-## Latest projects
+## 01 / Academic trajectory
 
-The showcase is ordered by the latest repository activity currently available on GitHub.
+```text
+[01]  BCA  >  COMPLETED
+[02]  MCA  >  IN PROGRESS
+      RK University
+```
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 02 / Engineering toolkit
+
+**Languages** — Kotlin · Java · JavaScript · TypeScript · Python · PHP · Dart · C#
+
+**Frontend & mobile** — Android · Jetpack Compose · Flutter · React · HTML · CSS · Tailwind CSS · Bootstrap
+
+**Backend** — Node.js · Express · FastAPI · ASP.NET · PHP
+
+**Data & infrastructure** — PostgreSQL · MySQL · SQL Server · MongoDB · Firebase · Supabase · Git · Docker · GitHub Actions
+
+**Engineering focus** — API design · authentication and authorization · relational modeling · testing · DSA · security fundamentals
+
+---
+
+## 03 / Selected projects
 
 ### 01 · AVASTRA / ParkFlow
 
@@ -66,9 +44,6 @@ Smart parking reservation and management platform with real-time slot availabili
 **Focus:** Reservations, access control, pricing, and management workflows.  
 Private repository.
 
-</td>
-<td width="50%" valign="top">
-
 ### 02 · Sahy-n
 
 Smart route-based carpooling and ride-sharing platform.
@@ -76,11 +51,6 @@ Smart route-based carpooling and ride-sharing platform.
 **Stack:** Flutter · Dart · Node.js · Express.js · MongoDB  
 **Focus:** Route-based matching and ride-sharing workflows.  
 Private repository.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 03 · Industrial Spare Part Portal
 
@@ -90,9 +60,6 @@ Industrial spare-parts portal built with ASP.NET.
 **Focus:** Product and spare-parts portal workflows.  
 [Repository](https://github.com/lucifers-0666/industrial-spare-part-portal)
 
-</td>
-<td width="50%" valign="top">
-
 ### 04 · Childex
 
 A PHP project currently under active development.
@@ -100,11 +67,6 @@ A PHP project currently under active development.
 **Stack:** PHP  
 **Focus:** Application development and server-side workflows.  
 Private repository.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 05 · Iffat Logistics
 
@@ -114,9 +76,6 @@ Full-stack logistics management website for inventory and operational data workf
 **Focus:** Logistics, inventory, and data management.  
 Private repository.
 
-</td>
-<td width="50%" valign="top">
-
 ### 06 · ZenoPay
 
 Payment orchestration platform with provider integrations, webhook verification, and order tracking.
@@ -124,11 +83,6 @@ Payment orchestration platform with provider integrations, webhook verification,
 **Stack:** Node.js · Express · EJS · Payment APIs  
 **Focus:** Payment-provider and order-management workflows.  
 [Repository](https://github.com/lucifers-0666/ZenoPay-V1)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 
 ### 07 · WealthOS
 
@@ -138,9 +92,6 @@ Personal finance dashboard for Indian equities and international ETFs with live 
 **Focus:** Market data, portfolio analysis, and finance products.  
 [Repository](https://github.com/lucifers-0666/WealthOS)
 
-</td>
-<td width="50%" valign="top">
-
 ### 08 · JavaScript Learning
 
 A structured learning repository covering JavaScript concepts and code examples.
@@ -149,10 +100,6 @@ A structured learning repository covering JavaScript concepts and code examples.
 **Focus:** Building stronger JavaScript fundamentals.  
 [Repository](https://github.com/lucifers-0666/javascript-learning)
 
-</td>
-</tr>
-</table>
-
 ### Additional work
 
 - **KHARCHA** — Flutter / Dart expense tracker with category breakdowns, budgeting, and offline-first synchronization. Private repository.
@@ -160,39 +107,26 @@ A structured learning repository covering JavaScript concepts and code examples.
 - **AR Furniture Viewer** — Kotlin / ARCore Android experience for placing 3D furniture using plane detection and gestures. Private repository.
 - **Destinova** — Travel discovery site built with HTML, CSS, and JavaScript. [Repository](https://github.com/lucifers-0666/Destinova)
 
+
+
+## 04 / Development telemetry
+
+GitHub's native contribution graph remains the primary record of my activity. The optional analytics snapshot below is generated from GitHub data, not synthetic code commits.
+
+<!-- metrics:start -->
+[Explore my live contribution history](https://github.com/lucifers-0666)
+<!-- metrics:end -->
+
+The analytics integration uses [lowlighter/metrics](https://github.com/lowlighter/metrics). See [setup and privacy notes](./METRICS.md). Automated refreshes are maintenance activity, not evidence of application development.
+
 ---
 
-## GitHub activity
+## 05 / Current direction
 
-My activity is tracked directly by GitHub. The contribution graph shown below this README is the authoritative live view of my daily work, total contributions, and contribution consistency.
+- Build reliable full-stack and mobile products with clear architecture.
+- Improve backend security, database integrity, automated tests and deployment workflows.
+- Develop stronger independent problem-solving and algorithmic skills.
 
-- [View my live contribution history](https://github.com/lucifers-0666)
-- [Browse my latest repositories](https://github.com/lucifers-0666?tab=repositories)
-- [Follow my coding practice on LeetCode](https://leetcode.com/24rSzptybG)
+**Engineering principle:** Make it work. Make it right. Make it fast.
 
-> Third-party commit and streak widgets were removed because they can fail, cache stale results, or exclude private activity. GitHub’s native contribution graph is more reliable for this profile.
-
----
-
-## Currently building
-
-- Production-oriented full-stack applications with clearer architecture.
-- Backend APIs, authentication, authorization, and database workflows.
-- PostgreSQL and Supabase-backed products.
-- Practical payment, order, and external-service integrations.
-- Stronger DSA, testing, documentation, and software engineering fundamentals.
-
-## Engineering principle
-
-> Make it work. Make it right. Make it fast.
-
-## Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/Explore-my%20repositories-161B22?style=flat-square&logo=github)](https://github.com/lucifers-0666?tab=repositories)
-[![LeetCode](https://img.shields.io/badge/Practice-on%20LeetCode-161B22?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/24rSzptybG)
-
-*Building software. Learning continuously. Shipping with intent.*
-
-</div>
+[Explore repositories](https://github.com/lucifers-0666?tab=repositories) · [Practice on LeetCode](https://leetcode.com/24rSzptybG)
